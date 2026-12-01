@@ -78,8 +78,8 @@
         scroll_wheel: scroll_wheel {
             compatible = "zmk,behavior-sensor-rotate";
             #sensor-binding-cells = <0>;
-            bindings = <&msc MOVE_Y(4)>, <&msc MOVE_Y(-4)>;
-            tap-ms = <10>;
+            bindings = <&msc MOVE_Y(100)>, <&msc MOVE_Y(-100)>;
+            tap-ms = <30>;
         };
     };
 
